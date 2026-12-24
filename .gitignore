@@ -1,0 +1,23 @@
+.godot/
+__pycache__/
+*.pyc
+
+# Test ve cekim ciktilari
+/test_*.txt
+/override.cfg
+
+# Dagitim hakki bilinmeyen referans gorseller
+/kaynak/referans/
+
+# Tanitim videosu ayri tutulur
+/tanitim_video/
+
+.env
+.env.*
+*.exe
+*.pck
+*.zip
+*.blend1
+Thumbs.db
+desktop.ini
+.DS_Store
